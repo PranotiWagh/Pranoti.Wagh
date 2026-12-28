@@ -1369,7 +1369,8 @@ section {
 /*--------------------------------------------------------------
 # Modern Responsive Project Cards
 --------------------------------------------------------------*/
-.project-card {
+.project-card,
+.resume-card {
   background: #ffffff;
   border-radius: 14px;
   box-shadow: 0 5px 25px rgba(69, 80, 91, 0.08);
@@ -1383,10 +1384,15 @@ section {
   position: relative;
 }
 
-.project-card:hover {
+.project-card:hover,
+.resume-card:hover {
   transform: translateY(-6px);
   box-shadow: 0 14px 34px rgba(5, 99, 187, 0.14);
   border-color: #c9e1fa;
+}
+
+.resume-card .resume-item {
+  padding-bottom: 0;
 }
 
 .project-header {
@@ -1520,8 +1526,9 @@ section {
     font-size: 28px;
   }
   
-  .project-card {
-    padding: 24px 18px;
+  .project-card,
+  .resume-card {
+    padding: 22px 18px;
   }
   
   .resume .resume-title {
